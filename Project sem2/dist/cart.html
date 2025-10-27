@@ -1,0 +1,246 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chart Shinyshop</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+     <div class="container mx-auto max-w-3xl px-4 py-8">
+        <!-- Cart Header -->
+        <div class="border border-pink-300 rounded-t-md">
+            <div class="grid grid-cols-12 gap-2 p-4 text-center font-medium">
+                <div class="col-span-5 text-left">Product</div>
+                <div class="col-span-3 text-center">Quantity</div>
+                <div class="col-span-2 text-center">Total</div>
+                <div class="col-span-2 text-center">Action</div>
+            </div>
+        </div>
+        
+        <!-- Cart Items -->
+        <div class="border-x border-b border-pink-300 mb-6">
+            <!-- Item 1 -->
+            <div class="grid grid-cols-12 gap-2 p-4 items-center border-b border-gray-200">
+                <div class="col-span-5 sm:col-span-5 flex items-center">
+                    <div class="w-20 h-20 bg-pink-100 rounded-lg p-2 mr-3 flex-shrink-0">
+                        <img src="/img/2p.png" alt="Mask Shiny Rose" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <h3 class="font-medium text-sm mr-9">Mask Shiny Rose</h3>
+                        <p class="text-xs text-gray-500">Glowy and sporty 02</p>
+                    </div>
+                </div>
+                
+                <div class="col-span-3 flex items-center justify-center">
+                    <div class="flex items-center border border-gray-300 rounded">
+                        <button class="px-2 py-1 text-gray-600">-</button>
+                        <input type="text" value="2" class="w-8 text-center text-sm border-x border-gray-300">
+                        <button class="px-2 py-1 text-gray-600">+</button>
+                    </div>
+                </div>
+                
+                <div class="col-span-2 text-center text-sm font-medium">
+                    Rp89.600
+                </div>
+                
+                <!-- <div class="col-span-2 flex justify-center">
+                    <button class="text-gray-400">
+                        <i class="fas fa-trash text-lg">HAPUS</i>
+                    </button>
+                </div> -->
+
+                <div class="col-span-2 text-center">
+                        <button class="font-medium text-gray-800">HAPUS</button>
+                    </div>
+            </div>
+            
+            <!-- Item 2 -->
+            <div class="grid grid-cols-12 gap-2 p-4 items-center border-b border-gray-200">
+                <div class="col-span-5 sm:col-span-5 flex items-center">
+                    <div class="w-20 h-20 bg-pink-300 rounded-lg p-2 mr-3 flex-shrink-0">
+                        <img src="/img/produk 1.png" alt="Blush Clear 02" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <h3 class="font-medium text-sm">Blush Clear 02</h3>
+                        <p class="text-xs text-gray-500">Set : read bean</p>
+                    </div>
+                </div>
+                
+                <div class="col-span-3 flex items-center justify-center">
+                    <div class="flex items-center border border-gray-300 rounded">
+                        <button class="px-2 py-1 text-gray-600">-</button>
+                        <input type="text" value="10" class="w-8 text-center text-sm border-x border-gray-300">
+                        <button class="px-2 py-1 text-gray-600">+</button>
+                    </div>
+                </div>
+                
+                <div class="col-span-2 text-center text-sm font-medium">
+                    Rp200.000
+                </div>
+                
+                <!-- <div class="col-span-2 flex justify-center">
+                    <button class="text-gray-400">
+                        <i class="fas fa-trash text-lg"></i>
+                    </button>
+                </div> -->
+                <div class="col-span-2 text-center">
+                        <button class="font-medium text-gray-800">HAPUS</button>
+                    </div>
+            </div>
+            
+            <!-- Item 3 -->
+            <div class="grid grid-cols-12 gap-2 p-4 items-center">
+                <div class="col-span-5 sm:col-span-5 flex items-center">
+                    <div class="w-20 h-20 bg-pink-100 rounded-lg p-2 mr-3 flex-shrink-0">
+                        <img src="/img/3p.png" alt="Lip Gloss Shiny" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <h3 class="font-medium text-sm">Lip Gloss Shiny</h3>
+                        <p class="text-xs text-gray-500">Set : pastel pink</p>
+                    </div>
+                </div>
+                
+                <div class="col-span-3 flex items-center justify-center">
+                    <div class="flex items-center border border-gray-300 rounded">
+                        <button class="px-2 py-1 text-gray-600">-</button>
+                        <input type="text" value="1" class="w-8 text-center text-sm border-x border-gray-300">
+                        <button class="px-2 py-1 text-gray-600">+</button>
+                    </div>
+                </div>
+                
+                <div class="col-span-2 text-center text-sm font-medium">
+                    Rp99.000
+                </div>
+                
+                <!-- <div class="col-span-2 flex justify-center">
+                    <button class="text-gray-400">
+                        <i class="fas fa-trash text-lg"></i>
+                    </button>
+                </div> -->
+                <div class="col-span-2 text-center">
+                        <button class="font-medium text-gray-800">HAPUS</button>
+                    </div>
+            </div>
+        </div>
+        
+        <!-- Cart Actions -->
+        <div class="flex flex-col sm:flex-row gap-2 mb-4 ">
+            <div class="flex items-center gap-2">
+                <button class=" text-white px-3 py-2 rounded text-sm" style="background-color: #B03052">Coupon Code</button>
+                <button class=" text-white px-3 py-2 rounded text-sm">Apply Code</button>
+                <button class="underline text-pink-500 text-sm" >Clear ShinyShop Cart</button>
+            </div>
+        </div>
+        
+        <!-- Checkout Section -->
+        <div class="flex flex-col sm:flex-row items-center justify-between p-4  rounded-md" style="background-color: #E195AB">
+            <div class="flex items-center mb-4 sm:mb-0">
+                <div class="w-6 h-6 mr-2">
+                    <input type="checkbox" class="w-4 h-4 rounded-sm bg-white border-gray-300">
+                </div>
+                <span class="text-sm">All</span>
+            </div>
+            
+            <div class="flex items-center gap-4">
+                <div class="text-right">
+                    <div class="text-sm">Total</div>
+                    <div class="font-bold text-lg">Rp99.000</div>
+                </div>
+                
+                <button class=" text-white px-6 py-2 rounded" style="background-color: #3D0301;">Chek Out</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

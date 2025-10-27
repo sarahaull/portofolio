@@ -1,0 +1,914 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lading Shinyshop</title>
+  <link href="./style.css" rel="stylesheet">
+</head>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+    
+    .playfair {
+        font-family: 'Playfair Display', serif;
+    }
+    
+    .poppins {
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .bg-custom-gradient {
+        background: linear-gradient(to bottom, #D1869A, #FFC6C6);
+      }
+    .bg-custom-gradient{
+      background: linear-gradient(to bottom, #EAD2D2, #D09899);
+    }
+    .bg-custom-gradient1{
+        background: linear-gradient(to bottom, #B03052, #E195AB) ;
+    }
+</style>
+</head>
+<body class="poppins bg-white">
+
+<!-- Navigation Bar -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-[#E195AB] px-6 py-3 shadow-md">
+    <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
+        <div class="flex items-center justify-between w-full md:w-auto mb-4 md:mb-0">
+            <a href="#" class="text-2xl font-bold playfair text-white">Shinyshop</a>
+            <button class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        
+        <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 w-full md:w-auto ">
+            <div class="flex space-x-6 mr-6 mr-36">
+                <a href="#" class=" text-white hover:underline mr-7">Home</a>
+                <a href="#" class=" text-white hover:underline mr-7">Kategori</a>
+                <a href="#" class=" text-white hover:underline mr-7">Produk</a>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <div class="relative">
+                    <input type="text" placeholder="Search" class="py-1 px-3 pr-8 rounded-full text-white w-full md:w-auto">
+                    <button class="absolute right-2 top-1/2 transform -translate-y-1/2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                </div>
+                
+                <a href="#" class="flex items-center text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                </a>
+                <div class="flex space-x-2">
+                  <a href="login.html" class="bg-pink-300 text-white py-1 px-3 rounded-full text-sm">Log in</a>
+                  <a href="register.html" class="bg-pink-300 text-white py-1 px-3 rounded-full text-sm">Sign in</a>
+              </div>
+               
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="container mx-auto px-8 py-12 pt-24">
+    <div class="flex flex-col md:flex-row items-center">
+        <!-- Left Content -->
+        <div class="w-full md:w-1/2 mb-8 md:mb-0">
+            <h3 class="text-lg text-gray-700 mb-2">Temukan Kecantikan Mu</h3>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 playfair">Shinyshop</h1>
+            <p class="text-gray-600 mb-8">Your Path to Flawless Skin Start Here, Harnees the Power of Nature for Beautiful Skin</p>
+            
+            <!-- Stats -->
+            <div class="flex flex-wrap justify-between mb-12 border-t border-b py-6">
+                <div class="text-center w-1/3">
+                    <p class="text-2xl font-bold">500+</p>
+                    <p class="text-xs text-gray-500">Organic Product</p>
+                </div>
+                <div class="text-center w-1/3">
+                    <p class="text-2xl font-bold">24K+</p>
+                    <p class="text-xs text-gray-500">Positive Review</p>
+                </div>
+                <div class="text-center w-1/3">
+                    <p class="text-2xl font-bold">10Y+</p>
+                    <p class="text-xs text-gray-500">Market Experience</p>
+                </div>
+            </div>
+            
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center">
+                <a href="#" class="bg-pink-700 text-white py-3 px-8 rounded w-full sm:w-auto text-center mb-4 sm:mb-0 sm:mr-4">Shop Now</a>
+                <a href="#" class="text-gray-700 underline py-3 px-4">Explore our Products</a>
+            </div>
+        </div>
+        
+        <!-- Right Image -->
+        <div class="w-full md:w-1/2 flex justify-center">
+            <div class="relative rounded-full overflow-hidden border-8 border-[#C86F86] w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96">
+                <img src="/img/home.png" alt="Woman with skincare products" class="object-cover w-full">
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container mx-auto px-4 py-12">
+  <div class="relative">
+      <!-- Timeline line -->
+      <div class="hidden md:block absolute top-6 left-0 right-0 h-0.5 bg-[#FFC6C6]">
+          <div class="absolute left-1/6 -translate-x-1/2 top-1/2 -translate-y-1/2 w-3 h-3  rounded-full bg-pink-800"></div>
+          <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-pink-800"></div>
+          <div class="absolute left-5/6 -translate-x-1/2 top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-pink-800"></div>
+      </div>
+      
+      <!-- Feature Cards -->
+      <div class="flex flex-col md:flex-row justify-between space-y-6 md:space-y-0 md:space-x-2">
+          <!-- Free Delivery Card -->
+          <div class="flex-1 bg-custom-gradient rounded-lg p-6 text-center">
+              <div class="flex justify-center mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+              </div>
+              <h3 class="font-semibold text-lg text-gray-800">Free Delivery</h3>
+          </div>
+          
+          <!-- Payment Card -->
+          <div class="flex-1 bg-gradient-to-b bg-custom-gradient rounded-lg p-6 text-center">
+              <div class="flex justify-center mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                  </svg>
+              </div>
+              <h3 class="font-semibold text-lg text-gray-800">Payment</h3>
+          </div>
+          
+          <!-- Original Products Card -->
+          <div class="flex-1 bg-gradient-to-b bg-custom-gradient rounded-lg p-6 text-center">
+              <div class="flex justify-center mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+              </div>
+              <h3 class="font-semibold text-lg text-gray-800">Original Products</h3>
+          </div>
+      </div>
+  </div>
+</div>
+
+ <!-- Our Top Category -->
+<div class="container mx-auto px-4 py-12">
+  <h2 class="text-2xl md:text-3xl font-bold text-center mb-10 relative playfair">
+      Our top Kategori
+      <span class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-36 h-0.5 bg-gray-800"></span>
+  </h2>
+  
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <!-- Lipstick Category -->
+      <div class="flex flex-col items-center">
+          <div class="bg-gray-200 rounded-lg w-full aspect-square mb-3 overflow-hidden">
+              <img src="/img/gm 1.png" alt="Lipstick" class="w-full h-full object-cover">
+          </div>
+          <h3 class="font-medium text-lg text-gray-800">Lipstick</h3>
+      </div>
+      
+      <!-- Skin tint Category -->
+      <div class="flex flex-col items-center">
+          <div class="bg-gray-200 rounded-lg w-full aspect-square mb-3 overflow-hidden">
+              <img src="/img/skin tint.png" alt="Skin tint" class="w-full h-full object-cover">
+          </div>
+          <h3 class="font-medium text-lg text-gray-800">Skin tint</h3>
+      </div>
+      
+      <!-- Cushion Category -->
+      <div class="flex flex-col items-center">
+          <div class="bg-gray-200 rounded-lg w-full aspect-square mb-3 overflow-hidden">
+              <img src="/img/cushion.png" alt="Cushion" class="w-full h-full object-cover">
+          </div>
+          <h3 class="font-medium text-lg text-gray-800">Cushion</h3>
+      </div>
+      
+      <!-- Masker Category -->
+      <div class="flex flex-col items-center">
+          <div class="bg-gray-200 rounded-lg w-full aspect-square mb-3 overflow-hidden">
+              <img src="/img/masker.png" alt="Masker" class="w-full h-full object-cover">
+          </div>
+          <h3 class="font-medium text-lg text-gray-800">Masker</h3>
+      </div>
+  </div>
+</div>
+
+
+
+<!-- Product Showcase Section -->
+<div class="bg-[#E195AB] py-12 px-4 md:px-8">
+  <div class="container mx-auto max-w-6xl">
+      <!-- Top Row -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+          <!-- Large Product Card 1 (Lipstick) -->
+          <div class="bg-pink-100 rounded-lg p-6 flex items-center md:col-span-1">
+              <div class="w-1/2">
+                  <img src="/img/1.png" alt="Lipstick product" class="object-contain h-40 w-auto">
+              </div>
+              <div class="w-1/2 pl-4">
+                  <p class="text-sm text-gray-800 mb-4">
+                      Lorem ipsum, or lipsum as it is sometimes known, is dummy text used in laying out print, graphic or web designs.
+                  </p>
+                  <a href="#" class="bg-[#B03052] text-white py-1 px-4 rounded text-sm inline-block hover:bg-[#B03052]">Shop Now</a>
+              </div>
+          </div>
+          
+          <!-- Medium Product Card 1 (Cream Tube) -->
+          <div class="bg-pink-100 rounded-lg p-6 md:col-span-1">
+              <div class="flex items-center h-full">
+                  <div class="w-1/3">
+                      <img src="/img/2.png" alt="Cream tube product" class="object-contain h-32 w-auto mx-auto">
+                  </div>
+                  <div class="w-2/3 pl-4">
+                      <p class="text-xs text-gray-800">
+                          Lorem ipsum, or lipsum as it is sometimes known, is dummy text used in laying out print, graphic or web designs.
+                      </p>
+                  </div>
+              </div>
+          </div>
+          
+          <!-- Medium Product Card 2 (Pink Jar) -->
+          <div class="bg-pink-100 rounded-lg p-6 md:col-span-1">
+              <div class="flex flex-col items-center">
+                  <div class="mb-3">
+                      <img src="/img/3.png" alt="Face cream jar" class="object-contain h-28 w-auto">
+                  </div>
+                  <div class="text-center">
+                      <p class="text-xs text-gray-800">
+                          Lorem ipsum, or lipsum as it is sometimes known, is dummy text used in laying out print, graphic or web designs.
+                      </p>
+                  </div>
+              </div>
+          </div>
+      </div>
+      
+      <!-- Bottom Row -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+          <!-- Small Product Card 1 (Compact) -->
+          <div class="bg-pink-100 rounded-lg p-6 md:col-span-3">
+              <div class="flex flex-col items-center">
+                  <div class="mb-3">
+                      <img src="/img/4.png" alt="Compact product" class="object-contain h-24 w-auto">
+                  </div>
+                  <div class="text-center">
+                      <p class="text-xs text-gray-800">
+                          Lorem ipsum, or lipsum as it is sometimes known, is dummy text used in laying out print, graphic or web designs.
+                      </p>
+                  </div>
+              </div>
+          </div>
+          
+          <!-- Small Product Card 2 (Face Mask) -->
+          <div class="bg-pink-100 rounded-lg p-6 md:col-span-3">
+              <div class="flex flex-col items-center">
+                  <div class="mb-3">
+                      <img src="/img/5.png" alt="Face mask product" class="object-contain h-24 w-auto">
+                  </div>
+                  <div class="text-center">
+                      <p class="text-xs text-gray-800">
+                          Lorem ipsum, or lipsum as it is sometimes known, is dummy text used in laying out print, graphic or web designs.
+                      </p>
+                  </div>
+              </div>
+          </div>
+          
+          <!-- Large Product Card 2 (Pink Serum) -->
+          <div class="bg-pink-100 rounded-lg p-6 flex items-center md:col-span-6">
+              <div class="w-1/3">
+                  <img src="/img/6.png" alt="Skin serum product" class="object-contain h-36 w-auto mx-auto">
+              </div>
+              <div class="w-2/3 pl-4">
+                  <p class="text-sm text-gray-800 mb-4">
+                      Lorem ipsum, or lipsum as it is sometimes known, is dummy text used in laying out print, graphic or web designs.
+                  </p>
+                  <a href="#" class="bg-[#B03052] text-white py-1 px-4 rounded text-sm inline-block hover:bg-[#B03052]">Shop Now</a>
+              </div>
+          </div>
+      </div>
+      
+      <!-- Pagination Dots -->
+      <div class="flex justify-center mt-8 space-x-2">
+          <span class="h-2 w-2 rounded-full bg-pink-600"></span>
+          <span class="h-2 w-2 rounded-full bg-pink-300"></span>
+          <span class="h-2 w-2 rounded-full bg-pink-300"></span>
+      </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container mx-auto px-4 py-8 max-w-6xl">
+  <!-- Popular Products Section -->
+  <h2 class="text-center text-2xl font-semibold mb-6 border-b-2 border-gray-200 pb-2 w-fit mx-auto">Popular products</h2>
+  <div id="data-product" class="flex" style="overflow-x: scroll;"></div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+      <!-- Product 1 -->
+      <div class="product-card bg-[#FFDBDB] rounded-lg p-4 flex flex-col items-center">
+          <div class="w-full h-40 flex items-center justify-center">
+              <img src="/img/1p.png" alt="Shiny Cushion" class="h-32 object-contain">
+          </div>
+          <div class="mt-2 text-center">
+              <h3 class="font-medium">Shiny Cushion</h3>
+              <p class="text-sm text-gray-600">Glowy and sparky 02</p>
+              <div class="flex justify-center my-1">
+                  <div class="flex text-yellow-400">
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                  </div>
+              </div>
+              <div class="flex justify-between items-center mt-2">
+                  <p class="font-semibold">Rp 240.000</p>
+                  <button class="cart-btn bg-[#E195AB] text-white rounded-full w-8 h-8 flex items-center justify-center">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                      </svg>
+                  </button>
+              </div>
+          </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card bg-[#FFDBDB] rounded-lg p-4 flex flex-col items-center">
+          <div class="w-full h-40 flex items-center justify-center">
+              <img src="/img/2.png" alt="Lip Gloss Shiny" class="h-32 object-contain">
+          </div>
+          <div class="mt-2 text-center">
+              <h3 class="font-medium">Lip Gloss Shiny</h3>
+              <p class="text-sm text-gray-600">Glowy and sparky 02</p>
+              <div class="flex justify-center my-1">
+                  <div class="flex text-yellow-400">
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                  </div>
+              </div>
+              <div class="flex justify-between items-center mt-2">
+                  <p class="font-semibold">Rp 99.000</p>
+                  <button class="cart-btn bg-[#E195AB] text-white rounded-full w-8 h-8 flex items-center justify-center">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                      </svg>
+                  </button>
+              </div>
+          </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card bg-[#FFDBDB] rounded-lg p-4 flex flex-col items-center" >
+          <a href="chekout.html" class=" rounded-lg p-4 text-center hover:shadow-lg transition"></a>
+          <div class="w-full h-40 flex items-center justify-center">
+              <img src="/img/3p.png" alt="Mask Shiny Rose" class="h-32 object-contain">
+          </div>
+          <div class="mt-2 text-center">
+              <h3 class="font-medium">Mask Shiny Rose</h3>
+              <p class="text-sm text-gray-600">Glowy and sparky 02</p>
+              <div class="flex justify-center my-1">
+                  <div class="flex text-yellow-400">
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                  </div>
+              </div>
+              <div class="flex justify-between items-center mt-2">
+                  <p class="font-semibold">Rp 89.600</p>
+                  <button class="cart-btn bg-[#E195AB] text-white rounded-full w-8 h-8 flex items-center justify-center">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                      </svg>
+                  </button>
+              </div>
+          </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card bg-[#FFDBDB] rounded-lg p-4 flex flex-col items-center">
+          <div class="w-full h-40 flex items-center justify-center">
+              <img src="/img/4p.png" alt="Blush Shiny ceri" class="h-32 object-contain">
+          </div>
+          <div class="mt-2 text-center">
+              <h3 class="font-medium">Blush Shiny ceri</h3>
+              <p class="text-sm text-gray-600">Glowy and sparky 02</p>
+              <div class="flex justify-center my-1">
+                  <div class="flex text-yellow-400">
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                      <span>★</span>
+                  </div>
+              </div>
+              <div class="flex justify-between items-center mt-2">
+                  <p class="font-semibold">Rp 90.970</p>
+                  <button class="cart-btn bg-[#E195AB] text-white rounded-full w-8 h-8 flex items-center justify-center">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                      </svg>
+                  </button>
+              </div>
+          </div>
+      </div>
+  </div>
+
+  <!-- New Products Section -->
+  <h2 class="text-center text-2xl font-semibold mb-6 border-b-2 border-gray-200 pb-2 w-fit mx-auto">New products</h2>
+  
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+      <!-- Feature Product with Model -->
+      <div class="md:col-span-5 bg-[#B03052] rounded-lg overflow-hidden">
+        <div class="flex justify-center">
+            <img src="/img/model.png" alt="Model" class=" object-cover h-80 w-64 ">
+          </div>
+      </div>
+
+      <!-- New Product 1 -->
+      <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="product-card bg-[#E195AB] rounded-lg p-4 relative overflow-hidden">
+              <div class="absolute top-2 right-2 bg-green-400 text-white px-3 py-1 rounded-md">
+                  NEW !!!
+              </div>
+              <div class="w-full h-48 flex items-center justify-center">
+                  <img src="/img/produk 1.png" alt="Lips Gloss Shiny Cherry" class="h-40 object-contain">
+              </div>
+              <div class="mt-4 text-center">
+                  <h3 class="font-medium">lips Glosy Shiny chery</h3>
+                  <div class="mt-2">
+                      <p class="text-gray-500 line-through">Rp 299.600</p>
+                      <p class="font-semibold">Rp 200.600</p>
+                  </div>
+                  <button class="mt-3 bg-[#D76C82] hover:bg-[#D76C82] text-white px-4 py-2 rounded-md w-full">
+                      Shop Now
+                  </button>
+              </div>
+          </div>
+
+          <!-- New Product 2 -->
+          <div class="product-card bg-[#E195AB] rounded-lg p-4 relative overflow-hidden">
+              <div class="absolute top-2 right-2 bg-green-400 text-white px-3 py-1 rounded-md">
+                  NEW !!!
+              </div>
+              <div class="w-full h-48 flex items-center justify-center">
+                  <img src="/img/produk 2.png" alt="Blush Clear 02" class="h-40 object-contain">
+              </div>
+              <div class="mt-4 text-center">
+                  <h3 class="font-medium">blush_clear 02</h3>
+                  <div class="mt-2">
+                      <p class="text-gray-500 line-through">Rp 250.000</p>
+                      <p class="font-semibold">Rp 195.900</p>
+                  </div>
+                  <button class="mt-3 bg-[#D76C82] hover:bg-[#D76C82] text-white px-4 py-2 rounded-md w-full">
+                      Shop Now
+                  </button>
+              </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="w-full bg-gradient-to-b bg-custom-gradient py-8">
+  <div class="container mx-auto px-4 max-w-6xl">
+      <!-- Deals Header and Timer -->
+      <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+          <div>
+              <h2 class="text-3xl md:text-4xl font-bold italic">Deals of<br>the Days</h2>
+          </div>
+          <div class="countdown text-2xl md:text-3xl font-semibold text-gray-700 mt-4 md:mt-0">
+              <span id="hours">08</span> : <span id="minutes">32</span> : <span id="seconds">29</span>
+          </div>
+      </div>
+
+      <!-- Carousel Container -->
+      <div class="carousel-container relative">
+          <!-- Navigation Buttons -->
+          <button class="nav-button absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/70 rounded-full w-10 h-10 flex items-center justify-center shadow-md">
+              <i class="fas fa-chevron-left text-gray-600"></i>
+          </button>
+          <button class="nav-button absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/70 rounded-full w-10 h-10 flex items-center justify-center shadow-md">
+              <i class="fas fa-chevron-right text-gray-600"></i>
+          </button>
+
+          <!-- Carousel -->
+          <div class="carousel flex overflow-x-auto md:overflow-hidden snap-x scroll-smooth py-4 no-scrollbar">
+              <!-- Product 1 -->
+              <div class="product-slide flex-none w-full md:w-1/3 px-2 snap-start">
+                  <div class="bg-[#D76C82] rounded-lg p-4 relative">
+                      <div class="absolute top-3 right-3">
+                          <div class="sale-badge bg-red-600 text-white px-3 py-1 rounded-md font-semibold">
+                              Sale %
+                          </div>
+                      </div>
+                      <div class="flex justify-center mb-4">
+                          <img src="/img/1p.png" alt="Shiny Cushion" class="h-40 object-contain">
+                      </div>
+                      <div class="bg-white/80 backdrop-blur-sm rounded-lg p-3">
+                          <h3 class="font-semibold text-lg">Shiny Cushion</h3>
+                          <p class="text-sm text-gray-600">Glowy and sparky 02</p>
+                          <div class="flex text-yellow-400 my-1">
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                          </div>
+                          <div class="flex justify-between items-center mt-2">
+                              <p class="font-semibold">Rp 240.000</p>
+                              <button class="bg-[#B03052] text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-pink-600 transition-colors">
+                                  <i class="fas fa-shopping-cart text-sm"></i>
+                              </button>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+
+              <!-- Product 2 -->
+              <div class="product-slide flex-none w-full md:w-1/3 px-2 snap-start">
+                  <div class="bg-[#D76C82] rounded-lg p-4 relative">
+                      <div class="absolute top-3 right-3">
+                          <div class="sale-badge bg-red-600 text-white px-3 py-1 rounded-md font-semibold">
+                              Sale %
+                          </div>
+                      </div>
+                      <div class="flex justify-center mb-4">
+                          <img src="/img/2diskon.png" alt="Lip Gloss Shiny" class="h-40 object-contain">
+                      </div>
+                      <div class="bg-white/80 backdrop-blur-sm rounded-lg p-3">
+                          <h3 class="font-semibold text-lg">Lip Gloss Shiny</h3>
+                          <p class="text-sm text-gray-600">Glowy and sparky 02</p>
+                          <div class="flex text-yellow-400 my-1">
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                          </div>
+                          <div class="flex justify-between items-center mt-2">
+                              <p class="font-semibold">Rp 99.000</p>
+                              <button class="bg-[#B03052] text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-pink-600 transition-colors">
+                                  <i class="fas fa-shopping-cart text-sm"></i>
+                              </button>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+
+              <!-- Product 3 -->
+              <div class="product-slide flex-none w-full md:w-1/3 px-2 snap-start">
+                  <div class="bg-[#D76C82] rounded-lg p-4 relative">
+                      <div class="absolute top-3 right-3">
+                          <div class="sale-badge bg-red-600 text-white px-3 py-1 rounded-md font-semibold">
+                              Sale %
+                          </div>
+                      </div>
+                      <div class="flex justify-center mb-4">
+                          <img src="/img/3p.png" alt="Mask Shiny Rose" class="h-40 object-contain">
+                      </div>
+                      <div class="bg-white/80 backdrop-blur-sm rounded-lg p-3">
+                          <h3 class="font-semibold text-lg">Mask Shiny Rose</h3>
+                          <p class="text-sm text-gray-600">Glowy and sparky 02</p>
+                          <div class="flex text-yellow-400 my-1">
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                          </div>
+                          <div class="flex justify-between items-center mt-2">
+                              <p class="font-semibold">Rp 89.600</p>
+                              <button class="bg-[#B03052] text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-pink-600 transition-colors">
+                                  <i class="fas fa-shopping-cart text-sm"></i>
+                              </button>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+
+              <!-- Extra Product for Scrolling (can be hidden initially) -->
+              <div class="product-slide flex-none w-full md:w-1/3 px-2 snap-start">
+                  <div class="bg-pink-400 rounded-lg p-4 relative">
+                      <div class="absolute top-3 right-3">
+                          <div class="sale-badge bg-red-600 text-white px-3 py-1 rounded-md font-semibold">
+                              Sale %
+                          </div>
+                      </div>
+                      <div class="flex justify-center mb-4">
+                          <img src="/api/placeholder/200/200" alt="Blush Shiny" class="h-40 object-contain">
+                      </div>
+                      <div class="bg-white/80 backdrop-blur-sm rounded-lg p-3">
+                          <h3 class="font-semibold text-lg">Blush Shiny</h3>
+                          <p class="text-sm text-gray-600">Glowy and sparky 02</p>
+                          <div class="flex text-yellow-400 my-1">
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                              <span>★</span>
+                          </div>
+                          <div class="flex justify-between items-center mt-2">
+                              <p class="font-semibold">Rp 90.970</p>
+                              <button class="bg-pink-500 text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-pink-600 transition-colors">
+                                  <i class="fas fa-shopping-cart text-sm"></i>
+                              </button>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+<script>
+  // Simple countdown timer functionality
+  function updateCountdown() {
+      const hoursElement = document.getElementById('hours');
+      const minutesElement = document.getElementById('minutes');
+      const secondsElement = document.getElementById('seconds');
+      
+      let hours = parseInt(hoursElement.textContent);
+      let minutes = parseInt(minutesElement.textContent);
+      let seconds = parseInt(secondsElement.textContent);
+      
+      seconds--;
+      
+      if (seconds < 0) {
+          seconds = 59;
+          minutes--;
+          
+          if (minutes < 0) {
+              minutes = 59;
+              hours--;
+              
+              if (hours < 0) {
+                  // Reset to a specific value or handle end of countdown
+                  hours = 8;
+                  minutes = 32;
+                  seconds = 29;
+              }
+          }
+      }
+      
+      hoursElement.textContent = hours.toString().padStart(2, '0');
+      minutesElement.textContent = minutes.toString().padStart(2, '0');
+      secondsElement.textContent = seconds.toString().padStart(2, '0');
+  }
+  
+  // Update countdown every second
+  setInterval(updateCountdown, 1000);
+  
+  // Carousel functionality
+  document.addEventListener('DOMContentLoaded', function() {
+      const carousel = document.querySelector('.carousel');
+      const slides = document.querySelectorAll('.product-slide');
+      const prevButton = document.querySelector('.nav-button:first-child');
+      const nextButton = document.querySelector('.nav-button:last-child');
+      
+      let currentIndex = 0;
+      const slideWidth = 100; // percentage
+      const slidesToShow = window.innerWidth < 768 ? 1 : 3;
+      const totalSlides = slides.length;
+      
+      function updateCarousel() {
+          const translateValue = -currentIndex * (slideWidth / slidesToShow);
+          carousel.style.transform = `translateX(${translateValue}%)`;
+      }
+      
+      prevButton.addEventListener('click', function() {
+          if (currentIndex > 0) {
+              currentIndex--;
+              updateCarousel();
+          }
+      });
+      
+      nextButton.addEventListener('click', function() {
+          if (currentIndex < totalSlides - slidesToShow) {
+              currentIndex++;
+              updateCarousel();
+          }
+      });
+      
+      // Handle window resize
+      window.addEventListener('resize', function() {
+          const newSlidesToShow = window.innerWidth < 768 ? 1 : 3;
+          
+          if (newSlidesToShow !== slidesToShow) {
+              currentIndex = 0;
+              updateCarousel();
+          }
+      });
+      
+      // Initialize
+      updateCarousel();
+  });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container mx-auto px-4 py-8 max-w-6xl">
+  <!-- Product Showcase Section -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Mask Lotus Product -->
+      <div class="product-card bg-[#FFC6C6] rounded-lg overflow-hidden">
+          <!-- Product Image Section -->
+          <div class="relative h-64 md:h-80 overflow-hidden">
+              <!-- Decorative Elements - Lotus Leaves -->
+              <div class="absolute top-4 left-4">
+                  <img src="/img/STELLA.png" alt="Lotus Leaves" class="h-24 object-contain">
+              </div>
+              
+              <!-- Product Image -->
+              <div class="absolute inset-0 flex items-center justify-center">
+                  <!-- Product Package -->
+                  <div class="absolute left-24 md:left-32 top-12 md:top-16 z-10 transform -rotate-6">
+                      <img src="/img/P1.png" alt="Mask Lotus Package" class="h-40 md:h-48 object-contain shadow-lg">
+                  </div>
+                  
+                  <!-- Model Image -->
+                  <div class="absolute right-4 md:right-8 h-full flex items-center">
+                      <img src="/img/MODEL2.png" alt="Model with Mask" class="h-56 md:h-72 object-contain">
+                  </div>
+              </div>
+          </div>
+          
+          <!-- Product Info Section -->
+          <div class="bg-white p-4 text-center">
+              <h3 class="text-xl text-pink-600 font-medium">Mask Lotus</h3>
+              <p class="text-sm text-gray-600 mt-2">
+                  Contains Centella Asiatica, Hyaluronic Acid and lotus leaves as anti-inflammatory and keeps skin moist so it looks brighter.
+              </p>
+          </div>
+      </div>
+
+      <!-- Liip Barry Jump Product -->
+      <div class="product-card bg-[#FFC6C6] rounded-lg overflow-hidden">
+          <!-- Product Image Section -->
+          <div class="relative h-64 md:h-80 overflow-hidden">
+              <!-- Decorative Elements - Berries -->
+              <div class="absolute top-4 left-4">
+                  <img src="/img/BERRY.png" alt="Berries" class="h-24 object-contain">
+              </div>
+              
+              <!-- Product Image -->
+              <div class="absolute inset-0 flex items-center justify-center">
+                  <!-- Product Package -->
+                  <div class="absolute left-24 md:left-32 top-12 md:top-16 z-10">
+                      <img src="/img/2p.png" alt="Lip Gloss Package" class="h-40 md:h-48 object-contain shadow-lg">
+                  </div>
+                  
+                  <!-- Model Image -->
+                  <div class="absolute right-4 md:right-8 h-full flex items-center">
+                      <img src="/img/MODEL 1.png" alt="Model with Lip Gloss" class="h-56 md:h-72 object-contain">
+                  </div>
+              </div>
+          </div>
+          
+          <!-- Product Info Section -->
+          <div class="bg-white p-4 text-center">
+              <h3 class="text-xl text-pink-600 font-medium">Liip barry jump</h3>
+              <p class="text-sm text-gray-600 mt-2">
+                  Contains Centella Asiatica, Hyaluronic Acid and lotus leaves as anti-inflammatory and keeps skin moist so it looks brighter.
+              </p>
+          </div>
+      </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<!-- Footer -->
+<footer class="bg-gradient-to-b bg-custom-gradient1 py-8">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Contact Info -->
+        <div>
+          <h3 class="text-2xl font-bold mb-4 text-white">Contact</h3>
+          <ul class="space-y-2 text-white">
+            <li>@ sssaira@mail.com</li>
+            <li>+88102533767</li>
+            <li>@ Shiny alopy</li>
+          </ul>
+          <!-- App Store Buttons -->
+          <div class="flex space-x-2 mt-4">
+            <a href="#" class="block w-32">
+              <img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-app-store.svg" alt="App Store" class="w-full">
+            </a>
+            <a href="#" class="block w-32">
+              <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play" class="w-full">
+            </a>
+          </div>
+        </div>
+        
+        <!-- Company Info 1 -->
+        <div>
+          <h3 class="text-2xl font-bold mb-4 text-white">Company</h3>
+          <ul class="space-y-2 text-white">
+            <li>About us</li>
+            <li>Blog</li>
+          </ul>
+        </div>
+        
+        <!-- Company Info 2 -->
+        <div>
+          <h3 class="text-2xl font-bold mb-4 text-white">Company</h3>
+          <ul class="space-y-2 text-white">
+            <li>About us</li>
+            <li>Blog</li>
+          </ul>
+          
+          <!-- Social Media Icons -->
+          <div class="flex space-x-4 mt-4">
+            <a href="#" class="text-white hover:text-pink-200">
+              <i class="fab fa-instagram text-2xl"></i>
+            </a>
+            <a href="#" class="text-white hover:text-pink-200">
+              <i class="fab fa-google text-2xl"></i>
+            </a>
+            <a href="#" class="text-white hover:text-pink-200">
+              <i class="fab fa-facebook text-2xl"></i>
+            </a>
+            <a href="#" class="text-white hover:text-pink-200">
+              <i class="fab fa-whatsapp text-2xl"></i>
+            </a>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="script.js"></script>
+</html>
